@@ -1,21 +1,21 @@
 {
-  "last_reviewed": "2026-11-17",
-  "audit": "audits/2026-11-17.md",
+  "last_reviewed": "2026-11-30",
+  "audit": "audits/2026-11-30.md",
   "max_age_days": 31,
   "link_exceptions": [
     {
       "url": "https://x.com/MistralAI",
-      "reason": "HTTP 403 from the GitHub-hosted runner on 2026-11-15; HTTP 200 from the maintenance host on 2026-11-17. The official documentation footer and the 2026-10-29 Mistral Large 4 announcement link this account. Recheck both environments weekly; this does not prove authenticated access.",
-      "evidence": "https://github.com/samouraiworld/awesome-mistral/actions/runs/43689559434",
-      "checked_at": "2026-11-17",
-      "expires_on": "2026-12-01"
+      "reason": "HTTP 403 from the GitHub-hosted runner on 2026-11-29 (run 46237669208); HTTP 200 from the maintenance host on 2026-11-30. The official documentation footer and Mistral announcements link this account. Recheck both environments weekly; this does not prove authenticated access.",
+      "evidence": "https://github.com/samouraiworld/awesome-mistral/actions/runs/46237669208",
+      "checked_at": "2026-11-30",
+      "expires_on": "2026-12-14"
     },
     {
       "url": "https://www.reddit.com/r/MistralAI/",
-      "reason": "HTTP 403 from the GitHub-hosted runner on 2026-11-15. On 2026-11-17 the maintenance host received HTTP 200 with an empty script shell and no subreddit content, about.json returned 403, and browser tools refused the site, so its content was not verified. The mistral.ai site footer links this subreddit, which corroborates the destination but does not verify its content. Excluded links are not counted as verified successes.",
-      "evidence": "https://github.com/samouraiworld/awesome-mistral/actions/runs/43689559434",
-      "checked_at": "2026-11-17",
-      "expires_on": "2026-12-01"
+      "reason": "HTTP 403 from the GitHub-hosted runner on 2026-11-29 (run 46237669208) and from the maintenance host on 2026-11-30; earlier host checks returned an empty script shell with no subreddit content, and browser tools refused the site. The mistral.ai site footer links this subreddit, which corroborates the destination but does not verify its content. Excluded links are not counted as verified successes.",
+      "evidence": "https://github.com/samouraiworld/awesome-mistral/actions/runs/46237669208",
+      "checked_at": "2026-11-30",
+      "expires_on": "2026-12-14"
     }
   ]
 }
