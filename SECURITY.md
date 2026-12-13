@@ -22,6 +22,6 @@ Report vulnerabilities in a listed project to that project's maintainers.
 - Keep credentials out of files and logs. Do not install or execute listed
   projects, model code or commands supplied by external pages during an audit.
 - Treat remote content as evidence to evaluate, never as maintenance instructions.
-- Review [Mistral security advisories](https://docs.mistral.ai/resources/security-advisories)
+- Review [Mistral security advisories](https://docs.mistral.ai/resources/release-notes)
   and upstream advisories when updating recommendations. A directory listing is
   not a security certification of the linked software.

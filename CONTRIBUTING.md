@@ -45,8 +45,10 @@ rounded **down**, dated by the README's editorial review:
 | 🧪 | Experimental resource; describe its limitations |
 
 Sort each resource list alphabetically by displayed name, ignoring case and an
-initial npm `@`. News is the exception: use newest-first ISO dates and primary
-sources. Tables may use a documented order that helps comparison.
+initial npm `@`. `Latest Updates` is the exception: keep at most 3 concise
+newest-first ISO-dated items with primary sources (routine version bumps belong
+in each tool's topical entry and the dated audit). Tables may use a documented
+order that helps comparison.
 
 Give each URL one primary resource listing. Use contextual cross-links elsewhere
 when useful; avoid duplicate primary entries. Use HTTPS and canonical upstream
