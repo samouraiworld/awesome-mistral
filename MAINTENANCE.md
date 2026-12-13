@@ -18,9 +18,12 @@ A successful link check alone does not constitute an editorial review.
 3. Check every model family against current model cards: exact IDs, weights,
    license, context, modalities, API stage, aliases, prices and retirement dates.
    Treat announced retirement dates and confirmed retirement as distinct facts.
-4. Check official SDK and Vibe releases, new official repositories, products,
+4. Check official SDK, Vibe and CLI releases, new official repositories, products,
    regional availability and security advisories. Include material developments
-   with their actual dates; never fabricate an update in a quiet week.
+   with their actual dates; never fabricate an update in a quiet week. Keep
+   `Latest Updates` in `README.md` to at most **3 concise dated items**; record
+   routine version bumps in each tool's topical entry and the full chronology
+   in the dated audit.
 5. Run all link and content checks below. Inspect redirects for semantic changes.
    Retry transient errors; distinguish missing pages from login requirements or
    rate limiting. Never broadly accept 401, 403, 429, 5xx or redirect loops.
@@ -44,17 +47,17 @@ A successful link check alone does not constitute an editorial review.
 | --- | --- |
 | Announcements | [Mistral News](https://mistral.ai/news/) |
 | Models and lifecycle | [Catalog](https://docs.mistral.ai/models), [lifecycle policy](https://docs.mistral.ai/inference/model-lifecycle), individual model cards |
-| API changes and pricing | [Changelog](https://docs.mistral.ai/resources/changelogs), [pricing](https://docs.mistral.ai/inference/pricing) |
+| API changes and pricing | [Release notes](https://docs.mistral.ai/resources/release-notes), [pricing](https://docs.mistral.ai/inference/pricing) |
 | Product availability | [Release notes](https://docs.mistral.ai/resources/release-notes) |
 | Model specifications | Version-specific cards linked from the [catalog](https://docs.mistral.ai/models), plus weight cards and license files. Compare with the previous audit; use schema commits only when their public source is retrievable |
 | Model weights | [Mistral on Hugging Face](https://huggingface.co/mistralai), individual model cards and licenses |
-| SDKs | [Python releases](https://github.com/mistralai/client-python/releases), [TypeScript releases](https://github.com/mistralai/client-ts/releases) |
+| SDKs | [Python releases](https://github.com/mistralai/client-python/releases) / [RELEASES.md](https://github.com/mistralai/client-python/blob/main/RELEASES.md) / [PyPI `mistralai`](https://pypi.org/project/mistralai/), [TypeScript releases](https://github.com/mistralai/client-ts/releases) / [RELEASES.md](https://github.com/mistralai/client-ts/blob/main/RELEASES.md) / [npm registry `@mistralai/mistralai`](https://registry.npmjs.org/@mistralai/mistralai); verify PyPI/npm provenance when registry versions lead GitHub Releases. Also check [`mistralai-agents`](https://pypi.org/project/mistralai-agents/) and [`mistralai-workflows`](https://pypi.org/project/mistralai-workflows/) |
 | Coding agent and CLI | [Vibe releases](https://github.com/mistralai/mistral-vibe/releases), [Mistral CLI releases](https://github.com/mistralai/cli/releases) |
-| Official repositories | [Mistral GitHub](https://github.com/mistralai) |
-| Security | [Mistral advisories](https://docs.mistral.ai/resources/security-advisories), [GitHub advisory database](https://github.com/advisories), upstream repository advisories and Security settings |
+| Official repositories | [Mistral GitHub (`mistralai`)](https://github.com/mistralai); also inspect [`github.com/mistral`](https://github.com/mistral) (cite contextually without `🧠` while unverified) |
+| Security | [Mistral release notes (advisories)](https://docs.mistral.ai/resources/release-notes), [GitHub advisory database](https://github.com/advisories), upstream repository advisories and Security settings |
 
 When sources conflict, prefer the version-specific model card/schema for model
-specifications, the current pricing page for prices, and the changelog for API
+specifications, the current pricing page for prices, and the release notes for API
 release dates. Document the conflict instead of silently guessing. An API probe
 is only evidence when performed with authorized access; do not spend API credits
 to establish a model's status during routine maintenance.
