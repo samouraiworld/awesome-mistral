@@ -332,6 +332,7 @@ Checked releases: Python [3.12.0](https://github.com/mistralai/client-python/rel
 
 - 🌍 [Fabric](https://github.com/danielmiessler/Fabric) ⭐ 44k+ – AI augmentation framework.
 - 🌍 [GPT Researcher](https://github.com/assafelovic/gpt-researcher) ⭐ 31k+ – Autonomous research agent.
+- 🧪 [newsletter-brief](https://github.com/Berlena/newsletter-brief) – Daily newsletter digest pipeline with documented Mistral setup; small personal project.
 - 🌍 [OpenHands](https://github.com/OpenHands/OpenHands) ⭐ 95k+ – AI software engineer (formerly OpenDevin).
 
 ## Demos & Examples
