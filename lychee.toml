@@ -16,9 +16,8 @@ cache = false
 remap = [
     '^https://github\.com/([^/]+)/([^/]+)/blob/([^#]+)(#.*)?$ https://raw.githubusercontent.com/$1/$2/$3',
 ]
-# Exact anti-bot exceptions: evidence and expiry (at most 14 days) in maintenance.json.
-# X and r/MistralAI ownership is corroborated upstream; both return 403 intermittently or consistently to the CI runner.
+# Exact anti-bot exception: evidence and expiry (at most 14 days) in maintenance.json.
+# Official X ownership is corroborated upstream; the CI runner returned HTTP 403.
 exclude = [
     '^https://x\.com/MistralAI$',
-    '^https://www\.reddit\.com/r/MistralAI/$',
 ]
