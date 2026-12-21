@@ -1,21 +1,14 @@
 {
-  "last_reviewed": "2026-12-18",
-  "audit": "audits/2026-12-18.md",
+  "last_reviewed": "2026-12-21",
+  "audit": "audits/2026-12-21.md",
   "max_age_days": 31,
   "link_exceptions": [
     {
       "url": "https://x.com/MistralAI",
-      "reason": "Intermittent HTTP 403 from GitHub-hosted runners: passed PR CI on 2026-12-13, then returned HTTP 403 on the post-merge push run 49134988531 minutes later; HTTP 200 with profile HTML locally. The official documentation footer and Mistral announcements corroborate this account; excluded links are not counted as verified successes.",
-      "evidence": "https://github.com/samouraiworld/awesome-mistral/actions/runs/49134988531",
-      "checked_at": "2026-12-13",
-      "expires_on": "2026-12-27"
-    },
-    {
-      "url": "https://www.reddit.com/r/MistralAI/",
-      "reason": "HTTP 403 from the GitHub-hosted runner on 2026-12-13 (run 49081676625); on the maintenance host, curl received HTTP 200 with an 8 KB script shell and no readable subreddit content. The mistral.ai site footer corroborates the destination but does not verify its content. Excluded links are not counted as verified successes; decide whether to retain or remove at the next review if still unverifiable.",
-      "evidence": "https://github.com/samouraiworld/awesome-mistral/actions/runs/49081676625",
-      "checked_at": "2026-12-13",
-      "expires_on": "2026-12-27"
+      "reason": "HTTP 403 from the GitHub-hosted runner in scheduled run 50595924934 on 2026-12-20 (previously intermittent: passed PR CI on 2026-12-13 before returning 403 post-merge); local curl received HTTP 200 with a 15 KB JS shell on 2026-12-21, so local probes no longer verify page content. Official documentation footers and Mistral announcements corroborate this account; excluded links are not counted as verified successes.",
+      "evidence": "https://github.com/samouraiworld/awesome-mistral/actions/runs/50595924934",
+      "checked_at": "2026-12-20",
+      "expires_on": "2027-01-03"
     }
   ]
 }
