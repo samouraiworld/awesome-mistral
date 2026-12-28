@@ -6,7 +6,7 @@ An independent community directory of Mistral AI models, developer tools, resear
 
 Curated for AI engineers, researchers and developers. Inclusion does not imply endorsement by Mistral AI or compatibility with every Mistral model.
 
-**Last editorial review: 2026-12-22.** Reviewed regularly (target weekly, never more than 31 days); see the [audit and sources](audits/2026-12-22.md), [maintenance process](MAINTENANCE.md), and [security policy](SECURITY.md). Star counts are rounded down snapshots from that review, not quality scores.
+**Last editorial review: 2026-12-28.** Reviewed regularly (target weekly, never more than 31 days); see the [audit and sources](audits/2026-12-28.md), [maintenance process](MAINTENANCE.md), and [security policy](SECURITY.md). Star counts are rounded down snapshots from that review, not quality scores.
 
 **Legend:**
 
@@ -39,7 +39,7 @@ Curated for AI engineers, researchers and developers. Inclusion does not imply e
 
 ## Latest Updates
 
-Three recent major highlights (publication or availability dates). Full history: [Mistral News](https://mistral.ai/news/), the [product release notes](https://docs.mistral.ai/resources/release-notes), and this repository's [dated audits](audits/2026-12-22.md).
+Three recent major highlights (publication or availability dates). Full history: [Mistral News](https://mistral.ai/news/), the [product release notes](https://docs.mistral.ai/resources/release-notes), and this repository's [dated audits](audits/2026-12-28.md).
 
 - **2026-12-22 · [Mistral Discovery](https://mistral.ai/news/mistral-discovery/)** – New AI-for-science team with partners including CNRS, INRIA, École Polytechnique, CERN, ASML and Samsung, highlighting quantum-matter preprints plus Mistral 5 math traces and a WebGPU demo.
 - **2026-12-21 · [Voxtral 3.1 audio family](https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family)** – Four Public Preview STT and TTS API models (`voxtral-*-3-1`, unchanged pricing): 54 offline STT languages (incl. Cantonese), 2 GB long-audio, and 39-language / 43-voice TTS.
@@ -69,7 +69,7 @@ Capabilities and deployment options vary by model and hosting provider:
 - 🧠 [Mistral Compute (AI Cloud)](https://mistral.ai/cloud/compute/) – GPU infrastructure for training and inference; consult the product page for deployment options and access.
 - 🧠 [Mistral Cookbook](https://github.com/mistralai/cookbook) – Official notebooks and examples for common use cases.
 - 🧠 [Mistral Forge](https://mistral.ai/news/forge) – Enterprise platform for training frontier-grade models on proprietary data.
-- 🧠 [Mistral Vibe](https://github.com/mistralai/mistral-vibe) ⭐ 5k+ – Native CLI coding agent with skills, subagents, hooks and PR tracking; requires Python 3.12+. Checked release: [3.2.7](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.7) (2026-12-18); minimum security baseline is 2.25.5 ([MAI-2026-003](https://docs.mistral.ai/resources/release-notes), [CVE-2026-93993](https://github.com/advisories/GHSA-92v2-hh9v-6vj5)). Vibe CLI text is excluded from Vibe output watermarking.
+- 🧠 [Mistral Vibe](https://github.com/mistralai/mistral-vibe) ⭐ 5k+ – Native CLI coding agent with skills, subagents, hooks and PR tracking; requires Python 3.12+. Checked release: [3.2.9](https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.9) (2026-12-23); minimum security baseline is 2.25.5 ([MAI-2026-003](https://docs.mistral.ai/resources/release-notes), [CVE-2026-93993](https://github.com/advisories/GHSA-92v2-hh9v-6vj5)). Vibe CLI text is excluded from Vibe output watermarking.
 - 🧠 [mistral-common](https://github.com/mistralai/mistral-common) – Official tokenization and pre-processing library (prerelease `v2.0.0rc1` adds `tekken.json` v15 for Mistral 5).
 - 🧠 [mistral-finetune](https://github.com/mistralai/mistral-finetune) – ⚠️ Archived, no longer maintained – use [Axolotl](https://github.com/axolotl-ai-cloud/axolotl), [Unsloth](https://github.com/unslothai/unsloth), or Hugging Face [TRL](https://github.com/huggingface/trl) instead.
 - 🧠 [mistral-inference](https://github.com/mistralai/mistral-inference) ⭐ 10k+ – ⚠️ Archived, no longer maintained – use [vLLM](https://github.com/vllm-project/vllm), [mistral.rs](https://github.com/EricLBuehler/mistral.rs), or the Mistral API instead.
@@ -82,7 +82,7 @@ Capabilities and deployment options vary by model and hosting provider:
 
 ### Flagship Models (API)
 
-Snapshot checked on **2026-12-22** against the [model catalog](https://docs.mistral.ai/models) and [pricing](https://docs.mistral.ai/inference/pricing). License refers to downloadable weights where available; API usage has separate service terms. Mistral 5 Flash (`mistral-5-flash` / `mistral-5-0-flash`) and Mistral 5 Nano (`mistral-5-nano` / `mistral-5-0-nano`) launched in Public Preview on 2026-12-17 with configurable `reasoning_effort` (`low`, `high` default, `max`). Large 4 (`mistral-large-4-0`) has been GA since 2026-11-05; `reasoning_effort="none"` returns HTTP 400 (default is `high`). Large 3 and Medium 3.5 were deprecated on 2026-10-31 (retirement 2027-04-30; `mistral-medium-latest` still appears on the deprecated Medium 3.5 card), and Codestral 25.08 on 2026-11-30 (retirement 2026-12-31); the remaining table rows are GA. Context is the advertised window, not a hardware requirement.
+Snapshot checked on **2026-12-28** against the [model catalog](https://docs.mistral.ai/models) and [pricing](https://docs.mistral.ai/inference/pricing). License refers to downloadable weights where available; API usage has separate service terms. Mistral 5 Flash (`mistral-5-flash` / `mistral-5-0-flash`) and Mistral 5 Nano (`mistral-5-nano` / `mistral-5-0-nano`) launched in Public Preview on 2026-12-17 with configurable `reasoning_effort` (`low`, `high` default, `max`). Large 4 (`mistral-large-4-0`) has been GA since 2026-11-05; `reasoning_effort="none"` returns HTTP 400 (default is `high`). Large 3 and Medium 3.5 were deprecated on 2026-10-31 (retirement 2027-04-30; `mistral-medium-latest` still appears on the deprecated Medium 3.5 card), and Codestral 25.08 on 2026-11-30 (retirement 2026-12-31); the remaining table rows are GA. Context is the advertised window, not a hardware requirement.
 
 Mistral Cloud also hosts selected third-party open-weight models unmodified (not Mistral models): [Z.ai GLM 5.4](https://docs.mistral.ai/models/zai-glm-5-4) (`zai-glm-5-4`, GA, Loop Transformer, multimodal, 1M context, $1.40/M input, $0.18/M cached, $4.40/M output), [Z.ai GLM 5.3](https://docs.mistral.ai/models/zai-glm-5-3) (`zai-glm-5-3`, GA, 1M context), [Z.ai GLM 5.3 Flash](https://docs.mistral.ai/models/zai-glm-5-3-flash) (`zai-glm-5-3-flash`, GA, 1M context), and [DeepSeek V4.1 Flash 1017](https://docs.mistral.ai/models/deepseek-v4-flash-1017) (`deepseek-v4-1-flash-1017`, Public Preview, 1M context). [Z.ai GLM 5.2](https://docs.mistral.ai/models/zai-glm-5-2) (`zai-glm-5-2`) passed its 2026-10-31 retirement date while its card still says Deprecated.
 
@@ -155,11 +155,11 @@ Four **Voxtral 3.1** models launched in Public Preview on **2026-12-21** at the 
 | [Mini TTS 3.1](https://docs.mistral.ai/models/voxtral-mini-tts-3-1) | `voxtral-mini-tts-3-1` | $13/M characters | Expressive offline/streaming TTS across 39 languages, 50+ dialects, 43 preset voices, instant/pro voice cloning, emotion/pace/pause tags and phoneme hints |
 | [Small Transcribe 3.1](https://docs.mistral.ai/models/voxtral-small-transcribe-3-1) | `voxtral-small-transcribe-3-1` | $0.004/min | Flagship offline STT and diarization with `speaker_references`, multi-language forcing and long-audio support across 54 languages |
 
-The [Voice Agents SDK](https://docs.mistral.ai/studio/audio/voice-agents/overview) combines audio, a language model and tool calls for browser, local and telephony applications. Phone integrations require enterprise access at launch. Voice Agents has separate per-minute pricing; consult the pricing page before deployment. Pin fixed `*-3-1` IDs for Voxtral 3.1: the 3.0 models ([Mini Transcribe 3](https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0), [Small Transcribe 3](https://docs.mistral.ai/models/voxtral-small-transcribe-3-0), [Mini Transcribe Realtime 3](https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0), [TTS 3](https://docs.mistral.ai/models/voxtral-mini-tts-3-0)) remain Public Preview and still hold the `-latest` aliases (`voxtral-mini-transcribe-latest`, `voxtral-small-transcribe-latest`, `voxtral-mini-transcribe-realtime-latest`, `voxtral-mini-tts-latest`), while `voxtral-mini-latest` and `voxtral-mini-realtime-latest` still appear on deprecated February 2026 cards.
+The [Voice Agents SDK](https://docs.mistral.ai/studio/audio/voice-agents/overview) combines audio, a language model and tool calls for browser, local and telephony applications. Phone integrations require enterprise access at launch. Voice Agents has separate per-minute pricing; consult the pricing page before deployment. Pin fixed `*-3-1` IDs for Voxtral 3.1: the 3.0 models ([Mini Transcribe 3](https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0), [Mini Transcribe Realtime 3](https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0), [Mini TTS 3](https://docs.mistral.ai/models/voxtral-mini-tts-3-0), [Small Transcribe 3](https://docs.mistral.ai/models/voxtral-small-transcribe-3-0)) remain Public Preview and still hold the `-latest` aliases (`voxtral-mini-transcribe-latest`, `voxtral-mini-transcribe-realtime-latest`, `voxtral-mini-tts-latest`, `voxtral-small-transcribe-latest`), while `voxtral-mini-latest` and `voxtral-mini-realtime-latest` still appear on deprecated February 2026 cards.
 
 ### Specialized Models
 
-- 🧠 [Clipstral](https://docs.mistral.ai/models/mistral-multimodal-embed) – API card for [Mistral Multimodal Embed](#general-purpose--reasoning) (`v1.0`, GA; no pricing row listed as of 2026-12-22).
+- 🧠 [Clipstral](https://docs.mistral.ai/models/mistral-multimodal-embed) – API card for [Mistral Multimodal Embed](#general-purpose--reasoning) (`v1.0`, GA; no pricing row listed as of 2026-12-28).
 - 🧠 [Codestral 25.08](https://docs.mistral.ai/models/codestral-25-08) – Proprietary API model for fill-in-the-middle code completion (`codestral-2508`, 128k context); no downloadable weights listed for this version. *(API deprecated 2026-11-30, published retirement 2026-12-31)*
 - 🧠 [Codestral Embed](https://docs.mistral.ai/models/codestral-embed-25-05) – API embedding model for code retrieval (`codestral-embed`).
 - 🧠 [Leanstral 1.5](https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B) – Lean 4 formal proof agent (119B / 6.5B active, Apache 2.0). Mistral reports 587/672 solved PutnamBench problems. *(legacy – published API retirement 2026-09-30 for `labs-leanstral-1-5`; no hosted successor named)*
@@ -202,7 +202,7 @@ Historical community fine-tunes of earlier Mistral models, retained for reproduc
 
 ### Official SDKs
 
-Checked releases: Python [3.14.0](https://github.com/mistralai/client-python/releases/tag/v3.14.0) (2026-12-22 on [PyPI](https://pypi.org/project/mistralai/3.14.0/) and GitHub; [RELEASES.md](https://github.com/mistralai/client-python/blob/main/RELEASES.md), [v3.0.0 migration guide](https://github.com/mistralai/client-python/blob/v3.0.0/MIGRATION.md)) and TypeScript [4.3.0](https://github.com/mistralai/client-ts/releases/tag/v4.3.0) (2026-12-21 on [npm registry](https://registry.npmjs.org/@mistralai/mistralai/4.3.0), 2026-12-22 on GitHub; [RELEASES.md](https://github.com/mistralai/client-ts/blob/main/RELEASES.md), following major breaking release 4.0.0). Both SDKs ship breaking changes in minor versions (e.g. TS 4.3.0 removed `RealtimeSessionOptions.verbatim` from the stable surface; Python 3.14.0 removed beta observability operations). Python 3.14.0 also added `audio.sessions.delete()` and `workflows.runs.stream_run_history()`. Both SDKs include `watermarking.detect()`. Companion Python packages on PyPI: `mistralai-agents` (1.2.1) for [Managed Agents](https://docs.mistral.ai/studio/agents/overview) and `mistralai-workflows` (4.3.1; Workflows GA announced 2026-12-17, v3 public support ends May 2027).
+Checked releases: Python [3.14.0](https://github.com/mistralai/client-python/releases/tag/v3.14.0) (2026-12-22 on [PyPI](https://pypi.org/project/mistralai/3.14.0/) and GitHub; [RELEASES.md](https://github.com/mistralai/client-python/blob/main/RELEASES.md), [v3.0.0 migration guide](https://github.com/mistralai/client-python/blob/v3.0.0/MIGRATION.md)) and TypeScript [4.3.0](https://github.com/mistralai/client-ts/releases/tag/v4.3.0) (2026-12-21 on [npm registry](https://registry.npmjs.org/@mistralai/mistralai/4.3.0), 2026-12-22 on GitHub; [RELEASES.md](https://github.com/mistralai/client-ts/blob/main/RELEASES.md), following major breaking release 4.0.0). Both SDKs ship breaking changes in minor versions (e.g. TS 4.3.0 removed `RealtimeSessionOptions.verbatim` from the stable surface; Python 3.14.0 removed beta observability operations). Python 3.14.0 also added `audio.sessions.delete()` and `workflows.runs.stream_run_history()`. Both SDKs include `watermarking.detect()`. Companion Python packages on PyPI: `mistralai-agents` (1.2.1) for [Managed Agents](https://docs.mistral.ai/studio/agents/overview) and `mistralai-workflows` (4.4.0; Workflows GA announced 2026-12-17, v3 public support ends May 2027).
 
 **Security:** [MAI-2026-002](https://docs.mistral.ai/resources/release-notes) documents compromised SDK releases from May 2026, including Python `mistralai` 2.4.6 and npm `@mistralai/mistralai` 2.2.2–2.2.4. Consult the advisory for the full affected-package list and remediation; these releases are not recommended.
 
@@ -221,7 +221,7 @@ Checked releases: Python [3.14.0](https://github.com/mistralai/client-python/rel
 
 - 🌍 [ExLlamaV2](https://github.com/turboderp-org/exllamav2) – ⚠️ Archived, no longer maintained – the upstream README points to [ExLlamaV3](https://github.com/turboderp-org/exllamav3) for continued development.
 - 🌍 [ExLlamaV3](https://github.com/turboderp-org/exllamav3) – Successor to ExLlamaV2: EXL3 quantization (QTIP-based), tensor/expert-parallel inference, continuous batching and speculative decoding for consumer GPUs.
-- 🌍 [llama.cpp](https://github.com/ggml-org/llama.cpp) ⭐ 140k+ – CPU/GPU inference with GGUF quantization.
+- 🌍 [llama.cpp](https://github.com/ggml-org/llama.cpp) ⭐ 141k+ – CPU/GPU inference with GGUF quantization.
 - 🌍 [SGLang](https://github.com/sgl-project/sglang) ⭐ 40k+ – Fast serving with RadixAttention.
 - 🌍 [Text Generation Inference](https://github.com/huggingface/text-generation-inference) ⭐ 10k+ – ⚠️ Archived, no longer maintained – use vLLM or SGLang instead.
 - 🌍 [vLLM](https://github.com/vllm-project/vllm) ⭐ 99k+ – High-throughput serving with PagedAttention; documented serving path for Mistral Large 4 and Ministral 3 (Mistral 5 Public Preview model cards recommend the reference vLLM fork under `github.com/mistral`, an unverified GitHub org).
@@ -251,7 +251,7 @@ Checked releases: Python [3.14.0](https://github.com/mistralai/client-python/rel
 - 🌍 [Hugging Face TRL](https://github.com/huggingface/trl) ⭐ 20k+ – RLHF and DPO training.
 - 🌍 [LLaMA-Factory](https://github.com/hiyouga/LlamaFactory) ⭐ 76k+ – Unified fine-tuning framework.
 - 🌍 [torchtune](https://github.com/meta-pytorch/torchtune) ⭐ 5k+ – ⚠️ No longer maintained – development wound down in 2025; use Axolotl or Unsloth instead.
-- 🌍 [Unsloth](https://github.com/unslothai/unsloth) ⭐ 84k+ – Fine-tuning and local inference tools; performance depends on the model and hardware.
+- 🌍 [Unsloth](https://github.com/unslothai/unsloth) ⭐ 85k+ – Fine-tuning and local inference tools; performance depends on the model and hardware.
 
 ### Training Infrastructure
 
@@ -306,9 +306,9 @@ Checked releases: Python [3.14.0](https://github.com/mistralai/client-python/rel
 ### Development Tools
 
 - 🧪 [Agent Standup](https://github.com/Atoll92/agent-standup) – VS Code extension, CLI and macOS app that visualizes local Mistral Vibe sessions as a team call. Its reader is upstream-tested on Vibe 2.26.1; Vibe 3 subagent events require support for the renamed `agents.*` tools and are not recognized by the current reader.
-- 🌍 [Langfuse](https://github.com/langfuse/langfuse) ⭐ 38k+ – Open-source LLM observability.
-- 🌍 [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 65k+ – Unified API for 100+ LLMs.
-- 🧠 [Mistral CLI](https://github.com/mistralai/cli) – Official standalone macOS/Linux binaries with SHA-256 checksums (binary distribution, not source). Checked release: [0.26.0](https://github.com/mistralai/cli/releases/tag/cli/v0.26.0) (2026-12-21); minor releases are often breaking (e.g. 0.26.0 stopped injecting app `POSTGRES_*` database settings into the app's agent in `mistral deploy`/`mistral dev`, favoring explicit worker `"database"` bindings), so read release notes before upgrading.
+- 🌍 [Langfuse](https://github.com/langfuse/langfuse) ⭐ 39k+ – Open-source LLM observability.
+- 🌍 [LiteLLM](https://github.com/BerriAI/litellm) ⭐ 66k+ – Unified API for 100+ LLMs.
+- 🧠 [Mistral CLI](https://github.com/mistralai/cli) – Official standalone macOS/Linux binaries with SHA-256 checksums (binary distribution, not source). Checked release: [0.26.1](https://github.com/mistralai/cli/releases/tag/cli/v0.26.1) (2026-12-23); minor releases are often breaking (e.g. 0.26.0 stopped injecting app `POSTGRES_*` database settings into the app's agent in `mistral deploy`/`mistral dev`, favoring explicit worker `"database"` bindings), so read release notes before upgrading.
 - 🌍 [Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12k+ – ML observability for LLM apps.
 - 🌍 [Promptfoo](https://github.com/promptfoo/promptfoo) ⭐ 28k+ – LLM evaluation and red-teaming.
 - 🌍 [Weights & Biases](https://wandb.ai) – Experiment tracking with LLM support.
@@ -318,7 +318,7 @@ Checked releases: Python [3.14.0](https://github.com/mistralai/client-python/rel
 ### Chat Interfaces
 
 - 🌍 [LibreChat](https://github.com/LibreChat-AI/LibreChat) ⭐ 48k+ – Multi-model chat interface.
-- 🌍 [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 161k+ – Self-hosted ChatGPT-like UI.
+- 🌍 [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 162k+ – Self-hosted ChatGPT-like UI.
 
 ### RAG & Knowledge Management
 
